@@ -54,7 +54,6 @@ image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs
 image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit1.png[] +
 image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit2.png[] +
 image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit3.png[] + 
-
 The effect of these commands are explained on the figure below: +
 image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit-explained.png[] +
 Glossary -- Part 2: 
@@ -69,7 +68,6 @@ image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs
 image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-add.png[] +
 image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-status-add.png[] +
 image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-reset.png[] +
-
 *Important:* only staged files will be commited. +
 image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit-staged.png[]
 
@@ -85,9 +83,9 @@ image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs
 ==== Browsing commit history on GitHub
 
 . You can browse pushed commits in the remote repository online using GitHub. You can select the _commits_ menu for a repository. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/commits-menu.png[] +
+image:https://raw.githubusercontent.com/wiki/McGill-ECSE429-Winter2022/tutorials/figs/Introduction/commits-menu.png[] +
 To get a link for a specific commit, click on the button with the first few characters of the hash of the commit. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/commits-select.png[]
+image:https://raw.githubusercontent.com/wiki/McGill-ECSE429-Winter2022/tutorials/figs/Introduction/commits-select.png[]
 
 ==== Linux commands cheat sheet:
  * `cd`: change/navigate directory
