@@ -1,8 +1,8 @@
 ## Get Started
 
-* [Join GitHub Organization](./Getting-Started)
+* [Join GitHub Organization](./Join the GitHub Organization)
 
-* [Introduction](./Introduction)
+* [Introduction](./Getting started with git and GitHub)
 
 ## Tutorial Notes
 
