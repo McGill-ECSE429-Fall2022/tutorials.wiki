@@ -1,8 +1,10 @@
 ## Get Started
 
-* [Join GitHub Organization](./Join the GitHub Organization)
+[jhsdb](ujhbsd)
 
-* [Introduction](./Getting started with git and GitHub)
+* [Join GitHub Organization](./Join-the-github-organization)
+
+* [Introduction](./Getting-started-with-git-and-GitHub)
 
 ## Tutorial Notes
 
