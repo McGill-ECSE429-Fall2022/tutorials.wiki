@@ -1,5 +1,3 @@
-# Join the GitHub Organisation - F2022, ECSE429
-
 Steps for signing up for GitHub classroom:
 1. Log in/Register on GitHub under https://github.com
 2. Open link https://classroom.github.com/a/f3HdBUM5
