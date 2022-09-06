@@ -1,4 +1,4 @@
-Steps for signing up for GitHub classroom:
+### Steps for signing up for GitHub classroom:
 1. Log in/Register on GitHub under https://github.com
 2. Open link https://classroom.github.com/a/f3HdBUM5
 3. Select your McGill ID from the list (there are multiple pages of IDs, see page selector at the bottom of the list), please **do not skip this step**
