@@ -1,6 +1,6 @@
 ## Get Started
 
-* [Join GitHub Organization](./Join-the-github-organization)
+* [Join the GitHub Organisation!](./Join-the-GitHub-Organisation)
 
 * [Getting started with git and GitHub](./Getting-started-with-git-and-GitHub)
 
