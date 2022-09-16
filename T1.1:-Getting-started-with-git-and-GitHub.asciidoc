@@ -19,7 +19,8 @@ Install the Git version control system (VCS) from https://git-scm.com/downloads.
 . Set your user as the owner of the repository.
 
 . Give a name for the repository (e.g., ecse429-tutorial-1), leave it _public_, then check _Initialize this repository with a README_. Click on _Create repository_ afterwards. At this point the remote repository is ready to use. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/create-repo.png[Creating a repository on GitHub]
+image::https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/create-repo.png[Creating a repository on GitHub]
+[Creating a repository on GitHub]
 
 ==== Cloning to a local repository
 
