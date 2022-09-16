@@ -9,7 +9,7 @@ Or check the tentative semester schedule below 👇 .
 | Class Week | Topics |
 |:-:|:-:|
 | 0️⃣ 0️⃣ | _No tutorial_ |
-| 0️⃣ 1️⃣ | Getting Started, Maven & Gradle, Code Review | 
+| 0️⃣ 1️⃣ | Git & GitHub, Maven & Gradle, Code Review | 
 | 0️⃣ 2️⃣ | Static Analyzers, SonarQube and Infer |  
 | 0️⃣ 3️⃣ | API & Exploratory Testing |
 | 0️⃣ 4️⃣ | Static Analysis Clinic |
