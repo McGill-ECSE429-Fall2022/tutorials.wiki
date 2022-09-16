@@ -1,0 +1,266 @@
+=== Git and GitHub
+Use this tutorial to get started with Git!
+Credits to: Marton Bur 
+
+==== Installing Git
+
+Install the Git version control system (VCS) from https://git-scm.com/downloads.
+
+==== Logging in to GitHub
+
+. Create an account on https://github.com/.
+
+. Verify your e-mail, then log in using your credentials.
+
+==== Creating a repository on GitHub
+
+. Visit https://github.com/ then click on _New repository_ (green buttom on the right).
+
+. Set your user as the owner of the repository.
+
+. Give a name for the repository (e.g., ecse429-tutorial-1), leave it _public_, then check _Initialize this repository with a README_. Click on _Create repository_ afterwards. At this point the remote repository is ready to use. 
+==== Cloning to a local repository
+
+. Open up a terminal (Git bash on Windows).
+
+. Navigate to the designated target directory (it is typical to use the `git` folder within the home directory for storing Git repositories, e.g., `cd /home/username/git`).
+
+. Using a Git client, clone this repository to your local Git repository. First, get the repository URL (use HTTPS for now). 
+Then, issue `git clone \https://url/of/the/repository.git`   
+
+
+. Verify the contents of the _working copy_ of the repository by `ls -la ./repo-name`. The _.git_ folder holds version information and history for the repository.
+
+==== Git basics
+
+. Open up a terminal and configure username and email address. These are needed to identify the author of the different changes. 
+Glossary -- Part 1: 
+
+ * *Git* is your version control software
+ * *GitHub* hosts your repositories
+ * A *repository* is a collection of files and their history
+ * A *commit* is a saved state of the repository
+
+. Enter the working directory, then check the history by issuing `git log`. 
+. Adding and commiting a file: use the `git add` and `git commit` commands. 
+
+Glossary -- Part 2: 
+* *Working Directory*: files being worked on right now
+* *Staging area*: files ready to be committed
+* *Repository*: A collection of commits 
+
+. Checking current status is done with `git status`. 
+
+. Staging and unstaging files: use `git reset` to remove files from the staging area. 
+*Important:* only staged files will be commited.
+
+. To display detailed changes in unstaged files use `git diff`, while use `git diff --staged` to show changes within files staged for commit. 
+
+. Reverting to a previous version is done using `git checkout`. 
+
+. The commands `git pull` (or the `git fetch` + `git rebase` combination) and `git push` are used to synchronize local and remote repositories. +
+
+
+==== Browsing commit history on GitHub
+
+. You can browse pushed commits in the remote repository online using GitHub. You can select the _commits_ menu for a repository. +
+image:figs/Introduction/commits-menu.png[] +
+To get a link for a specific commit, click on the button with the first few characters of the hash of the commit. +
+image:figs/Introduction/commits-select.png[]
+
+==== Linux commands cheat sheet:
+ * `cd`: change/navigate directory
+ * `ls`: list contents of a directory
+ * `ls -la`: list all contents of a directory in long listing format
+ * `touch`: create a file
+ * `cp`: copy a file
+ * `mv`: move a file
+ * `rm`: remove a file
+ * `mkdir`: create a directory
+ * `cp -r`: copy a directory recursively with its contents
+ * `rmdir`: remove a directory
+ * `rm -rf`: force to recursively delete a directory (or file) and all its contents
+ * `cat`: concatenate and print contents of files
+ * `nano`: an easy-to-use text editor
+
+The source for most of the images in the Git documentation: https://github.com/shabbir-hussain/ecse321tutorials/blob/master/01-githubTutorial1.pptx
+=== Maven
+Following the tutorial available at https://www.baeldung.com/maven, we will familiarize ourselves with Maven build automation tool. 
+Through this Wiki page, you can access a summary of the provided tutorial. For detailed instructions, please visit the provided URL. 
+
+==== Installing Maven and Other Prerequisites
+
+In order to use Maven for creating a sample project, it is necessary to have its precompiled package installed on your local machine. Furthermore, you need to make sure you have an OS-compatible Java JDK installed locally. 
+You may access Maven from https://maven.apache.org/download.cgi and a suitable Java JDK from https://www.oracle.com/java/technologies/javase-downloads.html. 
+
+==== What is Maven and Why We Use It?
+Creating a software product includes various steps such as handling dependencies, a compilation of source codes, packaging binary code into artifacts of various kinds and finally deploying those artifacts, locally or into a server. Although a developer may decide to carry out all of these stages manually, s/he may also choose to use a tool for automating them. The benefit of using such an automation tool is to reduce build errors as it helps the developer to focus on code construction independently. Apache Maven is a well-known tool, used for this purpose.
+
+==== Project Object Model (POM)
+Using a Project Object Model (POM), a developer can configure a Maven project. For doing so, based on the project description, its dependencies and modules' structure, different identifiers are added and removed from the project's pom.xml file. 
+
+. `<groupId>`: Unique base name of the project's developer company
+. `<artifactId>` : Unique name of the project 
+. `<version>`: The version of the project
+. `<packaging>` : The method for packaging the produced artifacts: e.g. JAR/ ZIP/ WAR
+
+==== Maven Dependency Management Feature
+Using `<dependencies>/<dependency>` coordinates, it is possible to declare an external library that the Maven project is dependent on.
+Each one of these dependencies is uniquely identified with their own unique identifier, i.e. `<groupId>`, `<artifactId>` and `<version>`.
+These dependencies are stored locally within a specific repository. Moreover, plug-ins and created artifacts are also stored within the mentioned repo. If necessary dependencies are already available within the local repo, they would be used to complete the build cycle; otherwise, Maven would download and then store them within its local repository. 
+Using the identifier `<properties>`, it is possible to access:
+. Version of the project's dependencies
+. Build path variables
+
+=== Build
+This section plays a critical role within the POM as it includes information on:
+
+. Default Maven goal: `<defaultGoal>`
+. Directory containing compiled artifacts : `<directory>`
+. Application(packaged artifacts) filename : `<fileName>: ${artifactId}-${version}`
+
+=== Lifecycle Phases
+Maven has different lifecycles including:
+. Compile
+. Package
+. Unit and integration tests 
+. Install
+. Deploy
+
+=== Creating a Simple Maven Project
+Now, we are going to create a Maven project. 
+For exact instructions, please use the URL provided at the top of this Wiki page. We would follow the steps outlined in section 5.
+However, you may find a summary of the steps here.
+
+1. Generating a simple "Hello World" project using Maven generate archetype
+
+   mvn archetype:generate
+
+2. Compiling the project.
+
+   mvn compile
+
+
+3. Packaging the project.
+
+   mvn package
+
+
+4. Executing the project.
+
+   java -cp [SNAPSHOT of the APP] [Main class]
+
+=== Gradle
+In this tutorial we would become familiar with the theoretical basis of Gradle. Future tutorials would contain hands-on practice for the framework. Such as Maven, Gradle is also a build framework, helping developers to automate their build different tasks. Using a "build.gradle" file, a developer may add various plugins and dependency libraries to configure their build. Furthermore, through adding tasks such as compile and jar, for packaging, and also specifying the main class of the application within the build.gradle, it is possible to use gradle for executing different build stages. 
+
+=== GitHub Code Reviews
+
+. Navigate to the folder for the working copy of your _ecse429-tutorial1_ from the previous section.
+
+. List all branches of the project, i.e. local and remote using the command (`git branch -a`). Switch -r would only list the remote branches. For listing only local branches use the command (`git branch`) without any switches.
+
+. Create & checkout a new branch named called `exercise`. (`git branch exercise && git checkout exercise` ) For creating a new branch and checking it out in a single command use (`git checkout -b exercise`)
+
+. Edit `README.md`. +
+```
+# ecse429-tutorial1
+
+A default java project generated by Maven.
+
+```
+
+. Commit your changes and push to your new branch. (`git add . && git commit -m "Adding brief project description" && git push origin exercise`) You can also set the local branch to track the upstream branch using the switch --set-upstream.
+
+. Open the main page for the repository on Github. Click on the green button in the upper right corner to open a _pull request_. +
+
+
+. Study the possible settings, then create the pull request. +
+
+
+. On the next page, click on _Files changed_. Place a comment in the updated file and start a review. +
+
+
+. Normally, the owner and the reviewer are two different participants, and GitHub offers more options when completing a review: _approve changes_ or _request changes_. This time simply click on _Finish review_ and _Comment_.
+
+. Merge the pull request. Delete the branch afterwards. +
+
+
+=== Gerrit Code Reviews
+
+. Go to http://gerrithub.io/, click on _First time Sign In_.
+
+. Authenticate with GitHub, then select the repositories you want to replicate with Gerrit. 
+[NOTE]
+You can select repositories to replicate anytime by navigating to _gerrithub.io > Open Gerrit Code Review > GitHub (in the top menubar) > Repositories_
+
+. Create a GerritHub password for HTTP access. Go to _your profile (upper right corner) > Settings > HTTP Credentials_, then click on _Generate New Password_. Make sure to save it somewhere, otherwise you need to generate it again next time.
+
+. Click on _Brows > Repositories_, then search for your repository. +
+
+. Select your project named after your repository, then set the settings below and click on _Save Changes_. +
+
+. Copy the command from the `git clone` command shown above the _Description_ text box after changing to _Clone with commit-msg hook_ and _http_. +
+[NOTE]
+Make sure you are issuing the `git clone` command in a folder that is not part of any git repository working copy in your file system. (In other words, you should do it in your `~/git` folder or the like.)
+Optionally, if you have SSH key installed to GitHub, you can import it to GerritHub and use that for authentication.
+
+. Paste the command to the terminal. Enter your generated password when prompted.
+
+==== Making a Change with Gerrit
+
+. Navigate to the repository. Edit the `README.md` file:
++
+```
+# ecse429-tutorial1
+
+# Edditing the README.md file for publishing first Gerrit CR
+```
+
+. Add, commit and push the changes. 
+
+. Observe the changes synced to GitHub, too.
+
+. Create a new change to the README.md file, and create a new commit. Do not push it yet!
+
+. Issue `git push origin HEAD:refs/for/main`. The outputs should show that a new Gerrit change is created.
+
+. Navigate to your GerritHub dashboard. Observe the changes there. +
+
+[NOTE]
+GitHub does not sync Gerrit changes, since they are pushed to a gerrit-specific branch (`refs/for/<<branchname>>`).
+
+==== Review and Manage a Change with Gerrit
+
+. Click on the change and explore the options on the web interface. +
+
+. Comment on the `README.md` file within the change suggesting a sample sentence. +
+
+. The comment will remain a draft up to the point until you submit your review. Click on the _Reply..._ button on the overview page for the change. +
+
+. Implement the modifications within the README.md file on your local machine.
++
+```
+# ecse429-tutorial1
+# Editing the README.md file for publishing first Gerrit CR
+# Editing the README.md file for responding back to the Gerrit CR and adding the changes
+```
+----
+
+. Append these modifications to the change
+
+----
+> git add README.md
+> git commit --amend -m [Amend Commit Message]
+> git push origin HEAD:refs/for/main
+----
++
+[CAUTION]
+It is very important to mention that in git, amending a pushed commit is a history-rewriting operation, that is in most cases to be avoided. However, Gerrit follows these changes by amending a previous commit that holds the previous version of the change.
+
+. Observe the new patch set online. +
+
+. Approve and verify the change. +
+
+. Submit the changes to the `main` branch. +
+
+. Soon the commit becomes visible in GitHub as well. Make sure to pull afterwards to update your local branches.
