@@ -6,15 +6,19 @@ Or check the tentative semester schedule below 👇 .
 
 ## Tentative Tutorial Schedule 📜
 
-| Tutorial number |                                        Topics                                       |
-|:---------------:|:-----------------------------------------------------------------------------------:|
-|        0️⃣ 0️⃣        |                Getting Started              | 
-|        0️⃣ 1️⃣        |                Maven & Gradle               | 
-|        0️⃣ 2️⃣        |                                   Code Review in GitHub and Gerrit Basics                                    | 
-|        0️⃣ 3️⃣        |                                        Static Analyzers, SonarQube and Infer                                        | 
-|        0️⃣ 4️⃣        |                                     API & Exploratory Testing                                     |
-|        0️⃣ 5️⃣        |                             Unit Testing (JUnit, AssertJ, Mockito)                             |
-|        0️⃣ 6️⃣        | Code Coverage, Docker and Integration Testing |
-|        0️⃣ 7️⃣        |                                     Acceptance Testing                                     |
-|        0️⃣ 8️⃣        |                                    Model-Based Testing                                   | 
-|        0️⃣ 9️⃣        |                                      Formal Verification by Model Checking                                     | 
+| Class Week | Topics |
+|:-:|:-:|
+| 0️⃣ 0️⃣ | No tutorial |
+| 0️⃣ 1️⃣ | Getting Started, Maven & Gradle, Code Review | 
+| 0️⃣ 2️⃣ | Static Analyzers, SonarQube and Infer |  
+| 0️⃣ 3️⃣ | API & Exploratory Testing |
+| 0️⃣ 4️⃣ | Static Analysis Clinic |
+| 0️⃣ 5️⃣ | Unit Testing, Code Coverage, Testing in Isolation (Mockito) |
+| 0️⃣ 6️⃣ | No tutorial (reading week) |
+| 0️⃣ 7️⃣ | Integration Testing |
+| 0️⃣ 8️⃣ | Acceptance Testing |
+| 0️⃣ 9️⃣ | Testing Clinic |
+| 1️⃣ 0️⃣ | Model-Based Testing | 
+| 1️⃣ 1️⃣ | Formal Verification by Model Checking | 
+| 1️⃣ 2️⃣ | V&V Clinic |
+| 1️⃣ 3️⃣ | Formal Verification by Model Checking | 
