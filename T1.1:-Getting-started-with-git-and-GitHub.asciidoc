@@ -20,9 +20,7 @@ Install the Git version control system (VCS) from https://git-scm.com/downloads.
 
 . Give a name for the repository (e.g., ecse429-tutorial-1), leave it _public_, then check _Initialize this repository with a README_. Click on _Create repository_ afterwards. At this point the remote repository is ready to use. +
 
-<img src="/assets/1-1-gettingStartedWithGitAndGitHub/create-repo.png">
-
-image::/assets/1-1-gettingStartedWithGitAndGitHub/create-repo.png[Creating a repository on GitHub]
+image::https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/create-repo.png[Creating a repository on GitHub]
 
 ==== Cloning to a local repository
 
@@ -31,18 +29,18 @@ image::/assets/1-1-gettingStartedWithGitAndGitHub/create-repo.png[Creating a rep
 . Navigate to the designated target directory (it is typical to use the `git` folder within the home directory for storing Git repositories, e.g., `cd /home/username/git`).
 
 . Using a Git client, clone this repository to your local Git repository. First, get the repository URL (use HTTPS for now). +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-repourl.png[Repository URL] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-repourl.png[Repository URL] +
 Then, issue `git clone \https://url/of/the/repository.git` +  
 You should get an output similar to this: +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-clone-result.png[Cloning a repository]
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-clone-result.png[Cloning a repository]
 
 . Verify the contents of the _working copy_ of the repository by `ls -la ./repo-name`. The _.git_ folder holds version information and history for the repository.
 
 ==== Git basics
 
 . Open up a terminal and configure username and email address. These are needed to identify the author of the different changes. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/gitconfig-username.png[Configuring username] +
-image:https://raw.githubusercontent.com/wiki/McGill-ECSE429-Winter2022/tutorials/figs/Introduction/gitconfig-email.png[Configuring email] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/gitconfig-username.png[Configuring username] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/gitconfig-email.png[Configuring email] +
 Glossary -- Part 1: 
 
  * *Git* is your version control software
@@ -51,44 +49,44 @@ Glossary -- Part 1:
  * A *commit* is a saved state of the repository
 
 . Enter the working directory, then check the history by issuing `git log`. Example output: +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-log-result.png[Example output for git log]
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-log-result.png[Example output for git log]
 
 . Adding and commiting a file: use the `git add` and `git commit` commands. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit1.png[] +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit2.png[] +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit3.png[] + 
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-commit1.png[] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-commit2.png[] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-commit3.png[] + 
 The effect of these commands are explained on the figure below: +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit-explained.png[] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-commit-explained.png[] +
 Glossary -- Part 2: 
 * *Working Directory*: files being worked on right now
 * *Staging area*: files ready to be committed
 * *Repository*: A collection of commits 
 
 . Checking current status is done with `git status`. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-status.png[]
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-status.png[]
 
 . Staging and unstaging files: use `git reset` to remove files from the staging area. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-add.png[] +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-status-add.png[] +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-reset.png[] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-add.png[] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-status-add.png[] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-reset.png[] +
 *Important:* only staged files will be commited. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-commit-staged.png[]
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-commit-staged.png[]
 
 . To display detailed changes in unstaged files use `git diff`, while use `git diff --staged` to show changes within files staged for commit. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-diff.png[]
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-diff.png[]
 
 . Reverting to a previous version is done using `git checkout`. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-checkout.png[]
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-checkout.png[]
 
 . The commands `git pull` (or the `git fetch` + `git rebase` combination) and `git push` are used to synchronize local and remote repositories. +
-image:https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Introduction/git-remote.png[]
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/git-remote.png[]
 
 ==== Browsing commit history on GitHub
 
 . You can browse pushed commits in the remote repository online using GitHub. You can select the _commits_ menu for a repository. +
-image:https://raw.githubusercontent.com/wiki/McGill-ECSE429-Winter2022/tutorials/figs/Introduction/commits-menu.png[] +
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/commits-menu.png[] +
 To get a link for a specific commit, click on the button with the first few characters of the hash of the commit. +
-image:https://raw.githubusercontent.com/wiki/McGill-ECSE429-Winter2022/tutorials/figs/Introduction/commits-select.png[]
+image:https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/1-1-gettingStartedWithGitAndGitHub/commits-select.png[]
 
 ==== Linux commands cheat sheet:
  * `cd`: change/navigate directory
