@@ -4,8 +4,7 @@
 
 ## Tutorial Notes
 
-* [Tutorial 1: Maven and Gradle](./Tutorial-1---Maven-and-Gradle)
-T1.1
-T1.2
-T1.3
-T2
+* [T1.1: Getting started with git and GitHub](./T1.1:-Getting-started-with-git-and-GitHub)
+* [T1.2: Maven & Gradle](./T1.2:-Maven-&-Gradle)
+* [T1.3:Code Review in GitHub and Gerrit](T1.3:-ode-Review-in-GitHub-and-Gerrit)
+* [T2: Static Analyzers - SonarQube and Infer](T2:-Static-Analyzers---SonarQube-and-Infer)
