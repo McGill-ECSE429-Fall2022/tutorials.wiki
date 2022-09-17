@@ -77,16 +77,16 @@ After creating the quality profile, it is possible to activate desired remaining
 Alongside of SonarQube, Infer (FaceBook Inc.) is another popular choice for running static analysis on projects. Similar to SonarQube, this analyzer covers multiple programming languages including compiling and scripting language. Furthermore, it is possible to change the setting of analysis for Infer to add or remove rules that are used as the basis of the analysis. For instance, in the default mode of the analysis, the target project would be analyzed for detecting "Resource Leak" vulnerabilities. It is possible to analyze the code for "Buffer Over Run" vulnerabilities as well (through passing **`-- bufferoverrun`** switch to the main command.
 
 . Infer Workflow
-
++
 Infer is being represented as an analyzers which follows similar steps of a compiling language. Based on this, Infer workflow includes two main phases:
 * Infer Capture: Capturing binaries, created after compiling the project's source codes, into the specific intermediate language used by Infer for running the analysis. 
 * Infer Analysis: Analyzing generated intermediate files, artifacts of the previous phase dumped into a newly created directory named "infer-out", for detecting potential vulnerabilities. 
 
 . Running static analysis using Infer
-
++
 It is possible to perform each phase of the analysis, i.e. capture and analysis, individually or as a global workflow.
 For running the analysis as a global workflow, simply run the following command in the root directory of your project including the specific build file:
-
++
 `infer run -- [build tech.] [<target>] [switch]`
 
 For our tutorial, we would run the analysis for a project with Maven build technology. So, we can run:
