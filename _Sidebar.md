@@ -2,8 +2,10 @@
 
 * [Join the GitHub Organisation!](./Join-the-GitHub-Organisation)
 
-* [Getting started with git and GitHub](./Getting-started-with-git-and-GitHub)
-
 ## Tutorial Notes
 
 * [Tutorial 1: Maven and Gradle](./Tutorial-1---Maven-and-Gradle)
+T1.1
+T1.2
+T1.3
+T2
