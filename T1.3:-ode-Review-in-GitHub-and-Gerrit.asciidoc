@@ -58,7 +58,7 @@ Optionally, if you have SSH key installed to GitHub, you can import it to Gerrit
 ```
 # ecse429-tutorial2
 
-# Edditing the README.md file for publishing first Gerrit CR
+# Editing the README.md file for publishing first Gerrit CR
 ```
 
 . Add, commit and push the changes. 
@@ -70,7 +70,6 @@ Optionally, if you have SSH key installed to GitHub, you can import it to Gerrit
 . Issue `git push origin HEAD:refs/for/main`. The outputs should show that a new Gerrit change is created.
 
 . Navigate to your GerritHub dashboard. Observe the changes there. +
-
 [NOTE]
 GitHub does not sync Gerrit changes, since they are pushed to a gerrit-specific branch (`refs/for/<<branchname>>`).
 
@@ -89,8 +88,6 @@ GitHub does not sync Gerrit changes, since they are pushed to a gerrit-specific 
 # Editing the README.md file for publishing first Gerrit CR
 # Editing the README.md file for responding back to the Gerrit RC and ammending the change
 ```
-----
-
 . Append these modifications to the change
 +
 [source,none]
