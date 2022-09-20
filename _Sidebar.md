@@ -11,4 +11,4 @@
 
 ## Additional Resources
 
-* [Exploratory Testing Notes Template](./Exploratory-Testing-Notes-Template)
+* [__Template__: Exploratory Testing Notes](./Exploratory-Testing-Notes-Template)
