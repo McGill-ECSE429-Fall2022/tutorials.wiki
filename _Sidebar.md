@@ -8,3 +8,7 @@
 * [T1.2: Maven & Gradle](./T1.2:-Maven-&-Gradle)
 * [T1.3: Code Review in GitHub and Gerrit](./T1.3:-Code-Review-in-GitHub-and-Gerrit)
 * [T2: Static Analyzers - SonarQube and Infer](./T2:-Static-Analyzers---SonarQube-and-Infer)
+
+## Additional Resources
+
+* [Exploratory Testing Notes Template](./Exploratory-Testing-Notes-Template)
