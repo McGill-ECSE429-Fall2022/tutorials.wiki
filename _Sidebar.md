@@ -9,6 +9,7 @@
 * [T1.3: Code Review in GitHub and Gerrit](./T1.3:-Code-Review-in-GitHub-and-Gerrit)
 * [T2: Static Analyzers - SonarQube and Infer](./T2:-Static-Analyzers---SonarQube-and-Infer)
 * [T3: API & Exploratory Testing](./T3:-API-&-Exploratory-Testing)
+* [T5.1: Unit-Testing, JUnit and Testing in Isolation, Mockito](./T5.1:-Unit-Testing,-JUnit-and-Testing-in-Isolation,-Mockito)
 
 ## Additional Resources
 
