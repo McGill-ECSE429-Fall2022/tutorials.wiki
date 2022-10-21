@@ -27,7 +27,7 @@ The meaning of Integration testing is quite straightforward- Integrate/combine t
 **1. Bottom Up:** 
 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Bottom_up.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Bottom_Up.png" height="300">
 </kbd>
 
 **2. Top Down:**
@@ -39,7 +39,7 @@ The meaning of Integration testing is quite straightforward- Integrate/combine t
 # Integration Testing Against a Real Database
 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Testing_aginst_real_db.png" height="350">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Testing_aginst_Real_db.png" height="350">
 </kbd>
 
 
