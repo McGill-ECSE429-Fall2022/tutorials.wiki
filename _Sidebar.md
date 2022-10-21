@@ -11,7 +11,7 @@
 * [T3: API & Exploratory Testing](./T3:-API-&-Exploratory-Testing)
 * [T5.1: Unit-Testing, JUnit and Testing in Isolation, Mockito](./T5.1:-Unit-Testing,-JUnit-and-Testing-in-Isolation,-Mockito)
 * [T5.2: Code Coverage, Java Code Coverage (JaCoCo) Tool](./T5.2:-Code-Coverage,-Java-Code-Coverage-(JaCoCo)-Tool)
-* [T6: Integration Testing](./T6:-Integration-Testing)
+* [T6: Integration Testing for Spring Boot](./T6:-Integration-Testing-for-Spring-Boot)
 
 ## Additional Resources
 
