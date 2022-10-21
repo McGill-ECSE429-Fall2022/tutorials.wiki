@@ -27,26 +27,26 @@ The meaning of Integration testing is quite straightforward- Integrate/combine t
 **1. Bottom Up:** 
 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/BottomUp.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Bottom_up.png" height="300">
 </kbd>
 
 **2. Top Down:**
 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Top down.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Top_down.png" height="300">
 </kbd>
 
 # Integration Testing Against a Real Database
 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Testing aginst Real db.png" height="350">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Testing_aginst_real_db.png" height="350">
 </kbd>
 
 
 # 3. Integration Testing Against Services with Caching Support
 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingServices.png" height="370">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Testing_services.png" height="370">
 </kbd>
 
 **Why Service Layer:**
@@ -56,12 +56,12 @@ The meaning of Integration testing is quite straightforward- Integrate/combine t
 * Caching 
 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingCache.png" height="400">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Testing_cache.png" height="400">
 </kbd>
 
 # 4. IntegrationTesting Against a Web Controller 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingWebController.png" height="350">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Testing_web_controller.png" height="350">
 </kbd>
 
 **e.g: Steps for rest controller:**
@@ -73,13 +73,13 @@ The meaning of Integration testing is quite straightforward- Integrate/combine t
 * Translate Exceptions
 # 5. Integration Testing For a Client App
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingWebClient.png" height="350">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/Testing_web_client.png" height="350">
 </kbd>
 
 # 6. Demo (Writing Integration Tests for Rest Service)
 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/directory.png" height="400">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/6-IntegrationTesting/directory.png" height="400">
 </kbd>
 
 ### Overview
