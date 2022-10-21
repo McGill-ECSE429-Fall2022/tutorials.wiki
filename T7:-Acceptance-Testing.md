@@ -2,7 +2,7 @@
 An acceptance test is a formal description of the behaviour of a software product, generally expressed as an example or a usage scenario.
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/Acceptance_test.jpg" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting/Acceptance_test.jpg" height="300">
 </kbd>
 
 ### Tool: Cucumber
@@ -27,7 +27,7 @@ You need the following:
 Please follow the instructions [here](https://www.javatpoint.com/install-cucumber-eclipse-plugin) to install the cucumber plugin in your eclipse. 
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/Cucumber_setup.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//Cucumber_setup.png" height="300">
 </kbd>
 
 Create a new maven project with the following details:
@@ -35,7 +35,7 @@ Create a new maven project with the following details:
 * groupid: <kbd> org.apache.maven.archtype(quick-start) </kbd>
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/maven_project.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//maven_project.png" height="300">
 </kbd>
 
 * Update the dependencies and properties of your POM file from [here](https://github.com/cucumber/cucumber-java-skeleton/blob/main/pom.xml).
@@ -48,7 +48,7 @@ BDD is a way for software teams to work that closes the gap between business peo
 * Producing system documentation that is automatically checked against the system’s behaviour
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/BDD.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//BDD.png" height="300">
 </kbd>
 
 For more please take a reference from [here](https://cucumber.io/docs/bdd/).
@@ -92,7 +92,7 @@ the example of this exercise -> list of ** feature files**.
 1. Add a feature package in your test folder and create a feature file name _menuManagement.feature_.
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/feature_add.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//feature_add.png" height="300">
 </kbd>
 
   * Add the following feature in the file:
@@ -112,13 +112,13 @@ the example of this exercise -> list of ** feature files**.
 2. Run the feature file:
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/feature_run.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//feature_run.png" height="300">
 </kbd>
 
 3. Analyze and understand the result.
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/feature result.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//feature_result.png" height="300">
 </kbd>
 
 ### Write step definition
@@ -126,13 +126,13 @@ the example of this exercise -> list of ** feature files**.
 1. Create a package stepDefinition as follows:
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/stepDefinition.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//step_definition.png" height="300">
 </kbd>
 
 2. Create a simple java class with name MenuManagementSteps as follows:
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/step_class.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//step_class.png" height="300">
 </kbd>
 
 3. Write the following step definition:
@@ -163,7 +163,7 @@ the example of this exercise -> list of ** feature files**.
 5. Run and analyze the exception:
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/feature_exception.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//feature_exception.png" height="300">
 </kbd>
 
 6. Write the logic for step definition and source class for it.
@@ -254,7 +254,7 @@ public class RestaurantMenuItem {
 7. Run as a feature and analyze the result:
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/full_run.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//full_run.png" height="300">
 </kbd>
 
 # 6. Test Runner
@@ -264,7 +264,7 @@ We are not going to run all your test cases from Eclipse. We are going to be run
 1. Add a package name <kbd>testrunners</kbd> and add a class named <kbd>MenuManagementTest</kbd> as follows:
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/test_runner.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//test_runner.png" height="300">
 </kbd>
 
   * Add the following code:
@@ -288,7 +288,7 @@ We are not going to run all your test cases from Eclipse. We are going to be run
 2. Go to your cmd and change the directory to your project and run <kbd> mvn test </kbd>:
 
 <kbd>
-  <img style="opacity: 0.5;;" src="./figs/test_cmd.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/7-AcceptanceTesting//test_cmd.png" height="300">
 </kbd>
 
 # 7. Tag, Background, and Hooks
