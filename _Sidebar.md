@@ -13,7 +13,7 @@
 * [T5.2: Code Coverage, Java Code Coverage (JaCoCo) Tool](./T5.2:-Code-Coverage,-Java-Code-Coverage-(JaCoCo)-Tool)
 * [T6: Integration Testing for Spring Boot](./T6:-Integration-Testing-for-Spring-Boot)
 * [T7: Acceptance Testing](./T7:-Acceptance-Testing)
-* [T8:-Model-Based Testing](./T8:-Model-Based-Testing)
+* [T8: Model-Based Testing](./T8:-Model-Based-Testing)
 
 ## Additional Resources
 
