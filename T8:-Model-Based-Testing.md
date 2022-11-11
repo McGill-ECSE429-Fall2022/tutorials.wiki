@@ -51,7 +51,7 @@ java -jar graphwalker-studio-4.3.1.jar
     * open the _side bar_ by clicking on the ![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/options.png) button.
     * toggle the _Start element_ switch.
 
-__NOTE:__ You may rename your model to something more relevant, like _CarDoorModel_.
+__NOTE:__ You should rename your model to something more relevant, like _CarDoorModel_. Additionally, the name of your model should be a valid Java Class name. Otherwise, you will run into issues during the Maven integration.
 
 __SAMPLE SOLUTION:__ A picture of a sample solution for the System Specification described above is located [here](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/solution-model.png).
 
