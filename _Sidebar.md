@@ -14,6 +14,7 @@
 * [T6: Integration Testing for Spring Boot](./T6:-Integration-Testing-for-Spring-Boot)
 * [T7: Acceptance Testing](./T7:-Acceptance-Testing)
 * [T8: Model-Based Testing](./T8:-Model-Based-Testing)
+* [T9: Formal Verification by Model Checking](./T9:-Formal-Verification-by-Model-Checking)
 
 ## Additional Resources
 
