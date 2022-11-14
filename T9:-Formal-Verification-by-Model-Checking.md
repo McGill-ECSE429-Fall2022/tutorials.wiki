@@ -20,28 +20,28 @@ I have included some pictures in this wiki entry, however, if you would like fur
 3. You may rename the initial state to _start_ and the final state to _end_.
 4. The automaton should look like this:
 
-![](https://github.com/mcgill-ecse429-fall2022/tutorials/blob/main/assets/9-formalverificationbymodelchecking/simpleModel.png)
+![](https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/9-FormalVerificationByModelChecking/simpleModel.png)
 
 #### Using the Simulator
 
 1. Move to the **Simulator** tab and load the newly created model.
 2. You should see one instance of your model (shown below), which will be named _Process_ by default.
 
-![](https://github.com/mcgill-ecse429-fall2022/tutorials/blob/main/assets/9-formalverificationbymodelchecking/simpleSimulation.png)
+![](https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/9-FormalVerificationByModelChecking/simpleSimulation.png)
 
 3. Note that the location highlighted in red is the current location of the transition system.
 4. The highlighted transition corresponds to the transition selected in the _Enabled Transitions_ pane:
 
-![](https://github.com/mcgill-ecse429-fall2022/tutorials/blob/main/assets/9-formalverificationbymodelchecking/simpleEnabledTransitions.png)
+![](https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/9-FormalVerificationByModelChecking/simpleEnabledTransitions.png)
 
 5. At this stage you may play around with your model and run some transitions (you do not have too many options for this specific example).
 6. A trace of the taken simulations will be shown in the _Simulation Trace_ pane on the left:
 
-![](https://github.com/mcgill-ecse429-fall2022/tutorials/blob/main/assets/9-formalverificationbymodelchecking/simpleSimTrace.png)
+![](https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/9-FormalVerificationByModelChecking/simpleSimTrace.png)
 
 7. The same trace will also be shown in a more visual manner in the bottom pane (you may need to change its size to see something.
 
-![](https://github.com/mcgill-ecse429-fall2022/tutorials/blob/main/assets/9-formalverificationbymodelchecking/simpleSimTraceVis.png)
+![](https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/9-FormalVerificationByModelChecking/simpleSimTraceVis.png)
 
 __NOTE:__ In the current example, the simulation possibilities are very limited. However, for the following example, and for the assignment, I suggest you explore the Simulation workspace thoroughly, as it may be very helpful to find potential problems with your model.
 
@@ -58,7 +58,7 @@ It is possible to reach the location end in our automaton
 4. You may add a comment containing the english language explanation of your query to make it easier to keep track of.
 5. Check whether the query holds for our automaton by clicking on the __Check__ button. You should receive an output like this:
 
-![](https://github.com/mcgill-ecse429-fall2022/tutorials/blob/main/assets/9-formalverificationbymodelchecking/simpleOutput.png)
+![](https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/9-FormalVerificationByModelChecking/simpleOutput.png)
 
 6. You may look at the trace that lead to the SAT/UNSAT conclusion by clicking on the __Get Trace__ button. This loads the trace into the __Simulator__ tab, where you can replay it, visualise it and analyse it. Once again, for this specific example, the trace is very simple (just a single transition).
 
@@ -116,7 +116,7 @@ __NOTE:__ As you may notice, both code snippets are symmetric. Therefore, instea
 
 Here is what the final template automaton should look like. For step-by-step instructions on how to create this automaton, you may watch the corresponding tutorial recording.
 
-![](https://github.com/mcgill-ecse429-fall2022/tutorials/blob/main/assets/9-formalverificationbymodelchecking/trafficModel.png)
+![](https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/9-FormalVerificationByModelChecking/trafficModel.png)
 
 Additional details concerning locations:
 * As you can see, the automaton contains 4 locations. Note that the RED LIGHT setting of the traffic light corresponds to two locations in the automaton (_Red_idle_, _Red_requested_). This is because in the above code snippets, there are two different actions that need to be performed subsequently before moving to the GREEN LIGHT setting.
@@ -157,7 +157,7 @@ int[0,1] request_1, request_2;
 
 Once you have completed your automaton and your system setup, you should move to the __Simulator__ tab. If you have done everything correctly, you should  see two instances of your `TrafficLight` automaton template:
 
-![](https://github.com/mcgill-ecse429-fall2022/tutorials/blob/main/assets/9-formalverificationbymodelchecking/trafficSimulation.png)
+![](https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/9-FormalVerificationByModelChecking/trafficSimulation.png)
 
 Notice the name of each instance indicated at the top left of the model. This will be important for the queries in the following step.
 
