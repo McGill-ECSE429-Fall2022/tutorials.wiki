@@ -167,7 +167,7 @@ public class CarDoorTest extends ExecutionContext implements CarDoorModel {
 
     @Override
     public void e_lock(){
-        System.out.println("e_unlock");
+        System.out.println("e_lock");
         door.lockDoor();
     }
 
