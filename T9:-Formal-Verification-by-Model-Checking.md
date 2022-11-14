@@ -25,7 +25,7 @@ I have included some pictures in this wiki entry, however, if you would like fur
 #### Using the Simulator
 
 1. Move to the **Simulator** tab and load the newly created model.
-2. You should see one instance of your model (shown below), which will be named _Process_ by default. The name of the model instance is specified in the `System declarations` file, accessiblethrough the left sidebar in the __Editor__ tab.
+2. You should see one instance of your model (shown below), which will be named _Process_ by default. The name of the model instance is specified in the `System declarations` file, accessible through the left sidebar in the __Editor__ tab.
 
 ![](https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/9-FormalVerificationByModelChecking/simpleSimulation.png)
 
