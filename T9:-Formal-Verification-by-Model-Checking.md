@@ -71,7 +71,7 @@ Here are some explanations for the common temporal logic operators in the query 
 3. `A<> p` - Eventally: For _all paths_, there exists _at least one state_ where **p** is satisfied.
 3. `A[] p` - Invariantly: For _all paths_, _all states_ satisfy **p**.
 
-### Exercise left to the reader
+#### Exercise left to the reader
 
 How would you formalize the `All paths reach the location end in our automaton` property?
 Is this property satisfied?
