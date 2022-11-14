@@ -49,7 +49,7 @@ __NOTE:__ In the current example, the simulation possibilities are very limited.
 
 For our simple example, we want to check whether the following property holds for our automaton:
 ```
-It is possible to reach the location end in our automaton
+It is possible to reach the location end in our automaton?
 ```
 
 1. Open the __Verifier__ tab.
@@ -70,6 +70,11 @@ Here are some explanations for the common temporal logic operators in the query 
 2. `E[] p` - Potentially Always : There exists _at least one path_ where _all states_ satisfy **p**.
 3. `A<> p` - Eventally: For _all paths_, there exists _at least one state_ where **p** is satisfied.
 3. `A[] p` - Invariantly: For _all paths_, _all states_ satisfy **p**.
+
+### Exercise left to the reader
+
+How would you formalize the `All paths reach the location end in our automaton` property?
+Is this property satisfied?
 
 
 # Traffic Lights Example
